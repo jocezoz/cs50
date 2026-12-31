@@ -1,0 +1,130 @@
+
+/* Style général de la page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation en haut à droite */
+nav {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #333333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Titre Google */
+h1 {
+    color: #4285F4;
+    font-size: 45px;
+    margin-top: 150px;
+}
+
+/* Barre de recherche */
+input[type="text"] {
+    width: 400px;
+    padding: 12px 20px;
+    border: 1px solid #dfe1e5;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Effet au survol de la barre */
+input[type="text"]:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+
+/* Bouton Google Search */
+input[type="submit"] {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Effet au survol du bouton */
+input[type="submit"]:hover {
+    border: 1px solid #dadce0;
+}
+/* Bouton de recherche avancée */
+.advanced-button {
+    background-color: #4285F4 !important;
+    color: white;
+    border: 1px solid #4285F4 !important;
+    border-radius: 3px;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.advanced-button:hover {
+    background-color: #357ae8 !important;
+}
+button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    border: 1px solid #dadce0;
+}
+
+/* Mise en page de la recherche avancée */
+.advanced-form {
+    width: 650px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.advanced-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.advanced-row label {
+    width: 220px;
+    font-size: 14px;
+}
+
+.advanced-row input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #dfe1e5;
+    border-radius: 2px;
+}
+
+/* Bouton bleu */
+.advanced-button {
+    display: block;
+    margin-left: auto;
+    background-color: #4285F4;
+    color: white;
+    border: 1px solid #4285F4;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
